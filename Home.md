@@ -4,3 +4,6 @@ Discord Group Link: https://discord.gg/UYZcW
 https://www.scribd.com/document/393957680/Minuets-21-11-18
 https://www.scribd.com/document/394968807/Minutes-28-11-18
 
+## Video animation
+https://drive.google.com/open?id=12ZUSlSjj0RXpQUjh1NrI9gDmtgSZ3oF1
+
