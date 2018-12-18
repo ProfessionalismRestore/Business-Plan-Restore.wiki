@@ -6,4 +6,6 @@ https://www.scribd.com/document/394968807/Minutes-28-11-18
 
 ## Video animation
 https://drive.google.com/open?id=12ZUSlSjj0RXpQUjh1NrI9gDmtgSZ3oF1
+## Finance- 
+https://drive.google.com/open?id=1apjloK74fwOwP86SFZD7cRni6GaaTilO
 
